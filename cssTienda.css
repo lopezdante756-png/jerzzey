@@ -1,0 +1,616 @@
+    /*==========================================
+        JERZZEY
+        F1 STREETWEAR
+==========================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+
+    --negro:#0B0B0D;
+
+    --gris:#16181D;
+
+    --rojo:#E10600;
+
+    --blanco:#F5F5F5;
+
+    --texto:#9CA3AF;
+
+    --radio:16px;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    background:var(--negro);
+
+    color:var(--blanco);
+
+    font-family:'Poppins',sans-serif;
+
+    overflow-x:hidden;
+
+}
+
+/* Scroll */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--rojo);
+
+    border-radius:20px;
+
+}
+
+/* Títulos */
+
+h1,h2,h3,h4{
+
+    font-family:'Bebas Neue',sans-serif;
+
+    letter-spacing:2px;
+
+}
+
+/* Links */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/* Imágenes */
+
+img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+/* Botones */
+
+.btn{
+
+    display:inline-block;
+
+    background:var(--rojo);
+
+    color:white;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    transition:.35s;
+
+    font-weight:600;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/* Contenedor */
+
+.container{
+
+    width:90%;
+
+    max-width:1400px;
+
+    margin:auto;
+
+}
+/*==================================
+            HEADER
+==================================*/
+
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    background: #0B0B0D;
+    border-bottom: 1px solid rgba(255,255,255,.05);
+}
+
+.nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    height:85px;
+
+}
+
+/* LOGO */
+
+.logo h1{
+
+    font-size:42px;
+
+    color:var(--blanco);
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.logo h1:hover{
+
+    color:var(--rojo);
+
+}
+
+/* MENÚ */
+
+.menu{
+
+    display:flex;
+
+    gap:40px;
+
+    list-style:none;
+
+}
+
+.menu a{
+    color: #F5F5F5;
+    font-size: 15px;
+    font-weight: 500;
+    position: relative;
+    transition: all .3s ease;
+}
+
+/* Línea roja */
+
+.menu a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:#E10600;
+
+    transition:.35s;
+
+}
+
+.menu a:hover::after{
+
+    width:100%;
+
+}
+
+.menu a:hover{
+
+    color:#E10600;
+
+    transform:translateY(-2px);
+
+}
+
+.menu a:hover::after{
+
+    width:100%;
+
+}
+/*==================================
+          RESPONSIVE
+==================================*/
+
+@media(max-width:900px){
+
+.menu{
+
+display:none;
+
+}
+
+}
+
+/*==================================
+            HERO
+==================================*/
+
+.hero{
+
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    align-items:center;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.55),
+            rgba(0,0,0,.70)
+        ),
+        url("img/banner/banner.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+}
+
+.hero-content{
+
+    max-width:650px;
+    padding-left:40px;
+    padding-top:130px;
+
+}
+
+.subtitle{
+
+    color:var(--rojo);
+
+    font-weight:700;
+
+    letter-spacing:5px;
+
+    font-size:18px;
+
+    text-transform:uppercase;
+
+    margin-bottom:15px;
+
+    display:block;
+
+}
+
+.hero h2{
+
+font-size:72px;
+
+line-height:74px;
+
+margin:15px 0;
+
+}
+
+.hero p{
+
+    color:var(--texto);
+
+    font-size:18px;
+
+    line-height:32px;
+
+    margin-bottom:40px;
+
+}
+@media(max-width:900px){
+
+.hero{
+
+text-align:center;
+
+}
+
+.hero h2{
+
+font-size:55px;
+
+line-height:60px;
+
+}
+
+.hero-content{
+
+margin:auto;
+
+}
+
+}
+/*==================================
+        PRODUCTOS
+==================================*/
+
+.products{
+
+    padding:100px 0;
+
+}
+
+
+.product-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+
+
+.card{
+
+    background:#111318;
+
+    border-radius:var(--radio);
+
+    overflow:hidden;
+
+    border:1px solid rgba(255,255,255,.05);
+
+    transition:.4s;
+
+    position:relative;
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:var(--rojo);
+
+}
+
+
+
+.card img{
+
+    height:380px;
+
+    object-fit:cover;
+
+    transition:.4s;
+
+}
+
+
+
+.card:hover img{
+
+    transform:scale(1.05);
+
+}
+
+
+
+.team{
+
+    position:absolute;
+
+    top:20px;
+
+    left:20px;
+
+    background:var(--rojo);
+
+    padding:8px 15px;
+
+    border-radius:20px;
+
+    font-size:12px;
+
+    font-weight:700;
+
+    z-index:2;
+
+}
+
+
+
+.card-info{
+
+    padding:25px;
+
+}
+
+
+
+.card-info h3{
+
+    font-size:28px;
+
+}
+
+
+
+.card-info p{
+
+    color:var(--texto);
+
+    margin:10px 0;
+
+}
+
+
+
+.card-info span{
+
+    color:white;
+
+    font-size:22px;
+
+    font-weight:700;
+
+}
+
+
+
+@media(max-width:900px){
+
+.product-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+/*==================================
+        SOBRE JERZZEY
+==================================*/
+
+
+.about{
+
+    padding:120px 0;
+
+    background:#111318;
+
+}
+
+
+
+.about-content{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+
+
+.about-text{
+
+    max-width:800px;
+
+    text-align:center;
+
+}
+
+
+
+.about-text h2{
+
+    font-size:60px;
+
+    line-height:1;
+
+    margin:25px 0;
+
+}
+
+
+
+.about-text p{
+
+    color:var(--texto);
+
+    font-size:18px;
+
+    line-height:32px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+@media(max-width:900px){
+
+
+.about-text h2{
+
+    font-size:42px;
+
+}
+
+
+}
+
+/*==================================
+        BOTÓN ABOUT
+==================================*/
+
+
+.about-btn{
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    padding:15px 35px;
+
+    background:linear-gradient(
+        135deg,
+        #E10600,
+        #8B0000
+    );
+
+    color:white;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    letter-spacing:1px;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    transition:.35s;
+
+    box-shadow:
+    0 0 20px rgba(225,6,0,.25);
+
+}
+
+
+
+.about-btn:hover{
+
+    transform:translateY(-5px);
+
+    background:white;
+
+    color:#0B0B0D;
+
+    box-shadow:
+    0 0 30px rgba(225,6,0,.5);
+
+}
